@@ -19,6 +19,16 @@ Website ini adalah **Pagar Modern Palembang** (`pagarmodernpalembang.com`), webs
 
 - **SUMBER-PENGETAHUAN.md:** Wajib dibaca sebelum memodifikasi kode atau menambah halaman baru. Berisi spesifikasi 3 jenis mesin workshop (Laser Fiber untuk logam, CNC Router untuk kayu/ACP/PVC, Laser CO2 untuk akrilik), ketebalan material, estimasi harga, daftar 90+ keyword, dan arsitektur SILO.
 - **Skill Penulisan Artikel:** Setiap pembuatan, pengeditan, atau ideasi artikel blog **WAJIB** menggunakan **skill `penulis-ahli`** (standar Google AI 2026, humanizer, anti-klise, dan E-E-A-T lokal Palembang).
+- **Placeholder prompt gambar (wajib):** Semua prompt gambar memakai placeholder, bukan deskripsi bebas. Karakter `@srifika` dan gambar referensi workshop sudah tersimpan di akun Google Flow, jadi prompt tidak boleh mendeskripsikan ulang identitas karakter maupun suasana workshop.
+
+  | Placeholder | Diganti menjadi |
+  | --- | --- |
+  | `##srifika##` | `@srifika` |
+  | `##workshop##` | gambar referensi workshop Sriwijaya Grafika |
+
+  Contoh: `Photorealistic photo of ##srifika## inspecting a laser cut steel gate panel in ##workshop##, Palembang, holding a tape measure`.
+
+  Placeholder dibiarkan apa adanya di frontmatter dan di `_workflow/inbox-gambar/ANTREAN.md`. Periksa dengan `python3 _workflow/gambar.py cek --site pagarmodernpalembang.com`.
 
 ---
 
