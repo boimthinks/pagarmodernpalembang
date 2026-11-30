@@ -26,13 +26,29 @@ workshop Talang Jambe, bukan ulangan artikel Pagar.
       lebar plat maksimum yang masih aman, batas beban roda, dan kapan manual
       tetap lebih masuk akal.
       Status: terbit 28 November 2026, 1.204 kata, gambar hero sudah terpasang.
-- [ ] `panduan-kanopi-carport-baja-ringan-vs-besi-hollow` — Kanopi Carport Baja
-      Ringan vs Besi Hollow (label `kanopi`, topik `panduan`).- [ ] `railing-balkon-kaca-vs-plat-cutting` — Railing Balkon Kaca vs Plat
-      Cutting Laser (label `railing`, topik `panduan`).
-- [ ] `partisi-ruangan-plat-cutting-untuk-kantor-dan-mushola` — Partisi Plat
+- [x] `kanopi-carport-baja-ringan-vs-besi-hollow` — Kanopi Carport Baja
+      Ringan vs Besi Hollow (label `kanopi`, topik `panduan`). 976 kata.
+      Status: terbit 28 November 2026, gambar hero sudah terpasang.
+- [x] `railing-balkon-kaca-vs-plat-cutting` — Railing Balkon Kaca Tempered vs
+      Plat Cutting Laser (label `railing`, topik `panduan`). 868 kata.
+- [x] `partisi-ruangan-plat-cutting-kantor-mushola` — Partisi Plat
       Cutting untuk Kantor dan Mushola Rumah (label `partisi`, topik `panduan`).
-- [ ] `perawatan-pagar-plat-cutting-musim-hujan-palembang` — Perawatan Pagar
+      785 kata.
+- [x] `perawatan-pagar-plat-cutting-musim-hujan-palembang` — Perawatan Pagar
       Plat Cutting Menghadapi Musim Hujan Palembang (label `blog`, topik `tips`).
+      785 kata.
+- [x] `tangga-rumah-balkon-terbuka-kisi-vertikal-palembang` — Railing Tangga
+      Kisi Vertikal untuk Balkon Terbuka (label `railing`, topik `panduan`).
+      755 kata.
+- [x] `pagar-rumah-2-lantai-balkon-minimalis-palembang` — Pagar Rumah Dua Lantai
+      dan Balkon Minimalis (label `balkon`, topik `panduan`). 765 kata.
+- [x] `garasi-carport-rumah-palembang-rangka-baja-kanopi` — Garasi Carport
+      dengan Rangka Baja Kanopi (label `kanopi`, topik `panduan`). 789 kata.
+
+> Catatan: tujuh draft di atas ditulis 28 November 2026 dengan `published: false`
+> dan tanggal rencana 29 November sampai 5 Desember 2026. Setiap artikel
+> diterbitkan satu per satu lewat `_workflow/terbit.py` setelah gambar hero-nya
+> tersedia.
 
 ---
 
