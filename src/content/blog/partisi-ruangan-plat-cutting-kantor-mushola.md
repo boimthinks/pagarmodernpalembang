@@ -4,13 +4,13 @@ titleSeo: "Partisi Ruangan Plat Cutting Laser untuk Kantor dan Mushola Palembang
 tipe: "artikel"
 label_produk: "partisi"
 excerpt: "Panduan memakai partisi plat cutting laser sebagai sekat kantor di dalam rumah dan pembatas mushola, dari kerapatan motif sampai cara memasang tanpa melubangi lantai."
-date: "01 Desember 2026"
+date: "1 Desember 2026"
 topik: "panduan"
 imgurl: "/blog/partisi-ruangan-plat-cutting-kantor-mushola_poco.webp"
 imgalt: "Partisi ruangan plat cutting laser motif ornamen untuk kantor dan mushola rumah Palembang"
 pengantar: "Rumah di Palembang banyak yang menambah ruang kerja di dalam hunian sejak kebiasaan bekerja dari rumah bertahan. Ruang tamu yang tadinya luas harus dibagi, tetapi dinding permanen membuat rumah terasa sempit dan mahal dibongkar kalau kebutuhan berubah. Partisi plat cutting laser menjawab sebagian masalah itu. Sisi yang sama juga dipakai untuk memisahkan area mushola tanpa kehilangan kesan lapang. Artikel ini membahas motif apa yang cocok untuk dua fungsi itu, cara memasang tanpa merusak lantai keramik, dan bagian yang sering salah dihitung."
 kesimpulan: "Partisi plat cutting bukan pengganti dinding kedap suara. Ia pembatas visual yang menjaga ruang tetap lapang. Untuk kantor di rumah, pakai motif dengan bukaan tiga puluh sampai lima puluh persen agar tidak pengap. Untuk mushola, kerapatan lebih tinggi di arah kiblat supaya pandangan terjaga, dengan bagian atas tetap terbuka. Kirim ukuran ruang dan arah yang ingin dipisahkan ke WhatsApp Sriwijaya Grafika 0852-1511-1125 untuk dibuatkan gambar kerja dan estimasi."
-published: false
+published: true
 faq:
   - question: "Apakah partisi plat cutting laser bisa meredam suara rapat di rumah?"
     answer: "Tidak bisa, karena motifnya berlubang dan suara tetap lewat. Kalau tujuan Anda meredam suara rapat, partisi plat cutting hanya berfungsi sebagai pembatas visual. Untuk kebutuhan kedap suara, perlu panel berinsulasi dengan susunan berbeda, dan itu di luar cakupan partisi dekoratif."
