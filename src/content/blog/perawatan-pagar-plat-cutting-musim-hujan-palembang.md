@@ -4,13 +4,13 @@ titleSeo: "Cara Merawat Pagar Plat Cutting Laser Saat Musim Hujan Palembang"
 tipe: "artikel"
 label_produk: "blog"
 excerpt: "Jadwal dan cara merawat pagar plat cutting laser di musim hujan Palembang, dari titik karat pertama, sela motif yang menyimpan air, sampai cat ulang tahunan."
-date: "02 Desember 2026"
+date: "2 Desember 2026"
 topik: "tips"
 imgurl: "/blog/perawatan-pagar-plat-cutting-musim-hujan-palembang_poco.webp"
 imgalt: "Perawatan pagar plat cutting laser di musim hujan Palembang, pemeriksaan sela motif dan cat ulang"
 pengantar: "Pagar plat cutting yang dipasang pada musim kemarau sering tampak sempurna sampai hujan pertama datang. Setelah itu, muncul bercak coklat kecil di sela motif yang sempit, lalu menyebar ke bagian bawah panel. Kebanyakan orang baru menyadari setelah bercak menjadi lebar. Artikel ini menjelaskan di mana karat paling sering mulai, urutan perawatan yang masuk akal dilakukan sendiri, dan kapan sebaiknya memanggil penyedia jasa."
 kesimpulan: "Karat pada pagar plat cutting hampir selalu mulai dari dua tempat, yaitu sela motif yang menyimpan air dan titik sambungan las yang catnya terlewat. Membersihkan sela setelah hujan deras dan menutup goresan sekecil apa pun dengan cat epoxy jauh lebih murah daripada mengecat ulang seluruh panel. Kalau bercak sudah mengangkat lapisan cat, cat ulang sebagian adalah jalan terbaik. Butuh konsultasi perawatan pagar lama, hubungi WhatsApp Sriwijaya Grafika 0852-1511-1125."
-published: false
+published: true
 faq:
   - question: "Berapa kali pagar plat cutting harus dicat ulang di Palembang?"
     answer: "Untuk pagar luar ruangan dengan cat dasar epoxy primer dua komponen dan cat akhir poliuretan, pengecatan ulang menyeluruh cukup setiap lima sampai tujuh tahun. Pengecatan sebagian pada titik tertentu biasanya diperlukan lebih cepat, sekitar dua sampai tiga tahun, tergantung paparan hujan dan posisi pagar."
