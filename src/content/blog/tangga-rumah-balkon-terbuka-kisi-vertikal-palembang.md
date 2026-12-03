@@ -4,13 +4,13 @@ titleSeo: "Railing Tangga Kisi Vertikal untuk Balkon Terbuka Palembang"
 tipe: "artikel"
 label_produk: "railing"
 excerpt: "Kenapa kisi vertikal lebih tepat dibanding kisi horizontal untuk railing tangga dan balkon terbuka di rumah Palembang, dari keamanan anak sampai sirkulasi udara."
-date: "03 Desember 2026"
+date: "4 Desember 2026"
 topik: "panduan"
 imgurl: "/blog/tangga-rumah-balkon-terbuka-kisi-vertikal-palembang_poco.webp"
 imgalt: "Railing tangga plat cutting laser kisi vertikal untuk balkon terbuka rumah Palembang"
 pengantar: "Ada alasan teknis mengapa kisi vertikal lebih sering dipakai pada railing tangga dan balkon terbuka di rumah Palembang. Alasan pertama soal keamanan, karena kisi horizontal mudah dijadikan pijakan anak saat memanjat. Alasan kedua soal kekuatan, karena beban tarik terbagi ke arah yang lebih menguntungkan. Alasan ketiga soal tampilan, karena garis vertikal membuat bangunan terasa lebih tinggi. Artikel ini membahas ketiganya sekaligus cara mengatur jarak antar kisi agar aman dan tetap ringan."
 kesimpulan: "Kisi vertikal memberi keamanan lebih baik pada rumah dengan anak kecil, sekaligus membuat balkon terasa lapang karena arah pandangan tidak terpotong garis mendatar. Jarak antar kisi sebaiknya tidak lebih dari sepuluh sentimeter, dan kisi wajib dilas ke rangka atas serta bawah, bukan hanya dikait. Untuk perhitungan bentang dan tinggi railing rumah Anda, hubungi WhatsApp Sriwijaya Grafika 0852-1511-1125."
-published: false
+published: true
 faq:
   - question: "Berapa jarak aman antar kisi vertikal pada railing balkon?"
     answer: "Maksimal sepuluh sentimeter, diukur dari sisi dalam ke sisi dalam. Ukuran ini mengikuti lebar tubuh anak kecil sehingga tidak bisa melewati celah. Kalau memakai motif plat cutting, jarak antar garis motif sebaiknya tidak lebih dari sepuluh sentimeter di bagian bawah, setinggi pinggang anak."
@@ -70,7 +70,7 @@ Untuk railing tangga dan balkon, kisi dari plat cutting biasanya memakai ketebal
 
 Handrail kayu solid masih menjadi pilihan paling nyaman untuk tangga dalam rumah, sementara balkon luar ruangan lebih cocok memakai pipa besi yang dilapisi cat. Kombinasi keduanya bisa dilihat pada katalog [railing tangga laser cutting](/railing/) dan [pagar balkon](/balkon/).
 
-Untuk rumah dua lantai dengan balkon sebagai area utama, ada pembahasan terpisah pada [pagar rumah dua lantai balkon minimalis Palembang](/balkon/pagar-rumah-2-lantai-balkon-minimalis-palembang/). Estimasi biaya per meter lari bisa dilihat di [harga pagar laser cutting per meter Palembang](/pagar/harga-pagar-laser-cutting-per-meter-palembang/), dan perhitungan detailnya bisa dikonsultasikan ke [Sriwijaya Grafika](/) di Talang Jambe.
+Untuk rumah dua lantai dengan balkon sebagai area utama, ada pembahasan terpisah pada [pagar balkon plat cutting](/balkon/). Estimasi biaya per meter lari bisa dilihat di [harga pagar laser cutting per meter Palembang](/pagar/harga-pagar-laser-cutting-per-meter-palembang/), dan perhitungan detailnya bisa dikonsultasikan ke [Sriwijaya Grafika](/) di Talang Jambe.
 
 ## Merawat Kisi Setelah Bertahun-Tahun Dipakai
 

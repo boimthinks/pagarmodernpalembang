@@ -52,6 +52,33 @@ workshop Talang Jambe, bukan ulangan artikel Pagar.
 
 ---
 
+## Batch 2 — Penguatan Silo Tipis (Draft 4 Desember 2026)
+
+Fokus: sudut teknis yang belum disentuh artikel lama, bukan ulangan motif.
+
+- [x] `gerbang-geser-plat-cutting-lahan-miring-palembang` — Gerbang Geser di
+      Lahan Miring Palembang (label `pintu`, topik `panduan`). Sudut bahasan:
+      pengukuran selisih ketinggian, rel meninggi dan saluran air, tambahan
+      beban roda, ketebalan plat, dan kapan beralih ke dorong atau lipat.
+      Tanggal rencana 6 Desember 2026.
+- [x] `kanopi-carport-bentang-lebar-tanpa-tiang` — Kanopi Carport Bentang Lebar
+      Tanpa Tiang (label `kanopi`, topik `panduan`). Sudut bahasan: perpindahan
+      beban saat tiang tengah dihilangkan, balok baja vs hollow, pondasi kolom,
+      kemiringan atap, dan plafon plat cutting. Tanggal rencana 7 Desember 2026.
+- [x] `pagar-balkon-aman-untuk-anak-palembang` — Pagar Balkon Aman untuk Anak
+      (label `balkon`, topik `tips`). Sudut bahasan: tinggi pagar, jarak kisi
+      maksimal, motif yang mudah dipanjat, pengikat ke beton, dan perawatan di
+      iklim Palembang. Tanggal rencana 8 Desember 2026.
+- [x] `partisi-kantor-kombinasi-kaca-dan-plat` — Partisi Kantor Kombinasi Kaca
+      dan Plat (label `partisi`, topik `panduan`). Sudut bahasan: pembagian tugas
+      plat dan kaca, penyesuaian per jenis ruangan, motif yang tidak mengganggu
+      konsentrasi, dan sambungan bongkar pasang. Tanggal rencana 9 Desember 2026.
+
+> Keempat draft ditulis dengan `published: false`, gambar menunggu generate
+> Google Flow, dan prompt sudah masuk `_workflow/inbox-gambar/ANTREAN.md`.
+
+---
+
 ## Catatan Anti-Kanibalisasi
 
 - `laserindopalembang.com` memegang topik jasa maklon: harga per meter plat
