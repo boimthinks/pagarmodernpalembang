@@ -4,6 +4,7 @@
 
 [build.environment]
   NETLIFY_DRAWER = "false"
+  NODE_VERSION = "26"
 
 [[redirects]]
   from = "/sitemap.xml"

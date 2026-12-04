@@ -4,13 +4,13 @@ titleSeo: "Pagar Rumah Dua Lantai dan Balkon Minimalis di Palembang"
 tipe: "artikel"
 label_produk: "balkon"
 excerpt: "Panduan menyatukan pagar rumah dua lantai dan balkon minimalis di Palembang, dari memilih ketebalan plat per lantai sampai komposisi motif yang tidak berlebihan."
-date: "04 Desember 2026"
+date: "5 Desember 2026"
 topik: "panduan"
 imgurl: "/blog/pagar-rumah-2-lantai-balkon-minimalis-palembang_poco.webp"
 imgalt: "Pagar rumah dua lantai dan pagar balkon minimalis plat cutting laser di Palembang"
 pengantar: "Rumah dua lantai di Palembang punya dua bidang pengaman yang sering dipesan terpisah, yaitu pagar di lantai dasar dan pengaman balkon di lantai atas. Padahal keduanya terlihat bersamaan dari jalan. Ketika motifnya tidak nyambung, rumah terasa seperti dua bangunan yang ditempel. Artikel ini membahas cara menyatukan keduanya tanpa membuat tampak depan penuh ornamen, termasuk ketebalan plat yang tepat untuk masing-masing lantai dan komposisi motif yang paling aman dipilih."
 kesimpulan: "Kunci tampak depan rumah dua lantai adalah satu motif utama dan satu motif pendukung, bukan dua motif yang bersaing. Pagar lantai dasar memakai plat lebih tebal karena menjadi garis depan, sementara railing balkon memakai plat lebih tipis dengan motif yang sama dalam versi lebih ringan. Privasi di lantai dasar dan keterbukaan di balkon bisa diatur lewat kerapatan, bukan lewat motif berbeda. Konsultasikan gambar tampak depan Anda ke WhatsApp Sriwijaya Grafika 0852-1511-1125 untuk dibuatkan komposisi motifnya."
-published: false
+published: true
 faq:
   - question: "Apakah pagar lantai dasar dan railing balkon harus memakai motif yang sama?"
     answer: "Sebaiknya satu keluarga motif, bukan harus identik. Contohnya motif floral untuk pagar bawah, lalu floral yang lebih sederhana dan lebih jarang untuk balkon. Yang penting bentuk dasarnya masih terbaca sebagai satu tema, sehingga dari jalan tidak terlihat dua pekerjaan terpisah."
