@@ -4,13 +4,13 @@ titleSeo: "Membangun Garasi Carport Rumah Palembang dengan Rangka Baja Kanopi"
 tipe: "artikel"
 label_produk: "kanopi"
 excerpt: "Panduan membangun garasi carport rumah di Palembang dengan rangka baja dan plafon plat cutting, dari tinggi minimal, kemiringan atap, sampai talang air hujan."
-date: "05 Desember 2026"
+date: "6 Desember 2026"
 topik: "panduan"
 imgurl: "/blog/garasi-carport-rumah-palembang-rangka-baja-kanopi_poco.webp"
 imgalt: "Garasi carport rumah di Palembang dengan rangka baja kanopi dan plafon plat cutting laser"
 pengantar: "Carport sering dianggap pekerjaan sederhana, cukup tiang dan atap. Kenyataannya, banyak carport di Palembang yang bermasalah bukan karena rangkanya lemah, melainkan karena salah ukuran tinggi, kemiringan atap terlalu kecil, atau talang yang tidak cukup. Akibatnya mobil tersenggol saat masuk, air hujan memutar balik ke halaman, dan plafon plat cutting cepat kusam karena rembesan. Artikel ini membahas angka-angka yang perlu diputuskan sebelum pengelasan dimulai."
 kesimpulan: "Tinggi bersih minimal tiga meter, kemiringan atap minimal lima derajat, dan talang berukuran cukup adalah tiga hal yang paling menentukan kenyamanan carport. Rangka baja kanopi dengan plafon plat cutting bisa menjadi nilai tambah fasad, asalkan perhitungan bracing dan kemiringan tidak diabaikan. Kirim ukuran lahan, dan foto arah hadap rumah ke WhatsApp Sriwijaya Grafika 0852-1511-1125 untuk dibuatkan gambar kerja carport Anda."
-published: false
+published: true
 faq:
   - question: "Berapa tinggi minimal carport rumah di Palembang?"
     answer: "Tinggi bersih dari lantai ke bagian bawah rangka sebaiknya minimal tiga meter. Untuk mobil keluarga dengan pintu belakang model MPV, tinggi tiga meter sudah cukup. Untuk kendaraan seperti pikap atau van, sediakan minimal tiga koma lima meter agar pintu dan bak bisa terbuka lepas."
