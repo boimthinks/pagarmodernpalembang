@@ -4,13 +4,13 @@ titleSeo: "Pintu Gerbang Geser Plat Cutting untuk Lahan Miring di Palembang"
 tipe: "artikel"
 label_produk: "pintu"
 excerpt: "Lahan miring membuat rel gerbang geser cepat macet dan air menggenang. Ini cara menyiasati kemiringan halaman Palembang tanpa mengorbankan motif plat cutting."
-date: "06 Desember 2026"
+date: "7 Desember 2026"
 topik: "panduan"
 imgurl: "/blog/gerbang-geser-plat-cutting-lahan-miring-palembang_poco.webp"
 imgalt: "Pintu gerbang geser plat cutting laser dipasang di lahan miring rumah Palembang"
 pengantar: "Banyak rumah di Palembang dibangun di lahan yang tidak benar-benar datar. Ada yang halaman depannya menurun ke jalan, ada yang justru menanjak karena urugan. Saat gerbang geser dipasang di kondisi seperti ini, masalahnya jarang muncul di hari pertama. Baru beberapa bulan kemudian rel terasa berat, roda berbunyi, dan air hujan menggenang di jalur rel. Semua itu bisa dicegah kalau kemiringan diukur sebelum plat dipotong."
 kesimpulan: "Lahan miring bukan alasan menolak gerbang geser, tetapi menuntut perencanaan rel yang berbeda. Naikkan rel dari permukaan tanah, buat saluran air di sisi bawah, dan pilih roda berpelindung debu. Kalau kemiringannya terlalu ekstrem, gerbang dorong atau lipat lebih masuk akal. Kirim foto dan ukuran halaman ke WhatsApp Sriwijaya Grafika 0852-1511-1125 agar kebutuhan rel dan plat bisa dihitung sejak awal."
-published: false
+published: true
 faq:
   - question: "Berapa kemiringan lahan yang masih aman untuk gerbang geser?"
     answer: "Selisih ketinggian sampai sekitar lima belas sentimeter sepanjang jalur rel masih bisa diatasi dengan pengganjal dan rel yang dipasang bertahap. Di atas itu, rel harus dibuat meninggi atau gerbang diganti model dorong. Yang tidak boleh dilakukan adalah memaksa rel menempel tanah pada lahan yang menurun tajam, karena roda akan menabrak tanjakan setiap kali bergerak."
