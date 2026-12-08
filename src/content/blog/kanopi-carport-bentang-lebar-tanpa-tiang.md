@@ -4,13 +4,13 @@ titleSeo: "Kanopi Carport Bentang Lebar Tanpa Tiang Tengah untuk Rumah Palembang
 tipe: "artikel"
 label_produk: "kanopi"
 excerpt: "Carport bentang enam meter tanpa tiang tengah menuntut balok baja yang benar, bukan hollow tipis. Ini hitungan sederhana sebelum kanopi plat cutting dipesan."
-date: "07 Desember 2026"
+date: "8 Desember 2026"
 topik: "panduan"
 imgurl: "/blog/kanopi-carport-bentang-lebar-tanpa-tiang_poco.webp"
 imgalt: "Kanopi carport bentang lebar tanpa tiang tengah dengan plafon plat cutting di Palembang"
 pengantar: "Carport dengan dua mobil sering terkendala satu hal sederhana, yaitu tiang di tengah yang menghalangi pintu mobil dibuka. Solusinya memang menghilangkan tiang tengah, tetapi konsekuensinya beban atap harus dipikul balok yang jauh lebih kuat. Banyak kanopi di Palembang ambruk bukan karena atapnya berat, melainkan karena baloknya dipilih berdasarkan harga, bukan berdasarkan bentang yang harus dilayani."
 kesimpulan: "Menghilangkan tiang tengah berarti memperbesar balok dan memperkuat pondasi di kedua ujung. Untuk bentang enam meter, rangka hollow biasa tidak cukup, perlu balok baja atau kombinasi kolom yang diperhitungkan. Kanopi plat cutting tetap bisa dipakai sebagai plafon dekoratif tanpa mengganggu struktur. Kirim ukuran carport ke WhatsApp Sriwijaya Grafika 0852-1511-1125 untuk dihitung kebutuhan balok dan penutup atapnya."
-published: false
+published: true
 faq:
   - question: "Berapa bentang maksimum carport yang masih aman tanpa tiang tengah?"
     answer: "Dengan balok baja profil yang benar, bentang enam meter masih bisa dilayani tanpa tiang tengah. Di atas tujuh meter, lendutan mulai sulit dikendalikan dan biasanya perlu kolom tambahan di sisi samping atau balok yang lebih tinggi. Angka pastinya bergantung pada beban atap dan jarak antar kolom."
