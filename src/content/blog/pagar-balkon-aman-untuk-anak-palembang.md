@@ -4,13 +4,13 @@ titleSeo: "Pagar Balkon Plat Cutting yang Aman untuk Anak di Rumah Palembang"
 tipe: "artikel"
 label_produk: "balkon"
 excerpt: "Jarak kisi, tinggi railing, dan pilihan motif menentukan apakah balkon aman untuk anak. Ini patokan praktis sebelum memesan pagar balkon plat cutting."
-date: "08 Desember 2026"
+date: "9 Desember 2026"
 topik: "tips"
 imgurl: "/blog/pagar-balkon-aman-untuk-anak-palembang_poco.webp"
 imgalt: "Pagar balkon plat cutting laser dengan kisi rapat yang aman untuk anak di rumah Palembang"
 pengantar: "Balkon lantai dua sering menjadi tempat favorit anak bermain karena pemandangannya terbuka. Sayangnya, banyak pagar balkon dipilih hanya berdasarkan motif yang terlihat bagus di foto, tanpa memeriksa jarak antar kisi. Anak kecil bisa menyelipkan kepala di celah yang terlihat sempit bagi orang dewasa, dan itu kejadian yang tidak ingin dialami siapa pun."
 kesimpulan: "Pagar balkon yang aman untuk anak memiliki tinggi minimal seratus sepuluh sentimeter, jarak kisi tidak lebih dari sepuluh sentimeter, dan tidak memiliki palang horizontal yang mudah dipanjat. Motif plat cutting bisa tetap dekoratif selama bidang bawahnya cukup rapat. Kirim ukuran balkon ke WhatsApp Sriwijaya Grafika 0852-1511-1125 untuk memilih motif yang aman sekaligus enak dilihat."
-published: false
+published: true
 faq:
   - question: "Berapa tinggi pagar balkon yang aman untuk anak?"
     answer: "Praktik yang umum dipakai adalah minimal seratus sepuluh sentimeter dari permukaan lantai balkon. Untuk anak yang aktif memanjat, tinggi seratus dua puluh sentimeter lebih aman. Yang juga penting adalah tidak ada benda di dekat pagar yang bisa dipakai sebagai pijakan, seperti pot tanaman besar atau kursi."

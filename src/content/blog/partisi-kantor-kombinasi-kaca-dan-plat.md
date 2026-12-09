@@ -4,13 +4,13 @@ titleSeo: "Partisi Kantor Kombinasi Kaca dan Plat Cutting Laser di Palembang"
 tipe: "artikel"
 label_produk: "partisi"
 excerpt: "Kaca memberi kesan luas, plat cutting memberi privasi. Ini cara membagi keduanya pada partisi kantor agar ruang tetap terang tanpa kehilangan fokus kerja."
-date: "09 Desember 2026"
+date: "9 Desember 2026"
 topik: "panduan"
 imgurl: "/blog/partisi-kantor-kombinasi-kaca-dan-plat_poco.webp"
 imgalt: "Partisi kantor kombinasi kaca dan plat cutting laser di ruang kerja Palembang"
 pengantar: "Ruang kantor di Palembang banyak yang dibangun tanpa sekat permanen karena menyesuaikan bangunan sewa. Partisi plat cutting menjadi jalan tengah yang mudah dipasang dan mudah dibongkar. Namun partisi plat penuh membuat ruangan terasa sempit dan gelap, sementara partisi kaca penuh memberi kesan terbuka tetapi tidak memberi privasi. Menggabungkan keduanya menyelesaikan dua masalah itu sekaligus."
 kesimpulan: "Kombinasi yang paling masuk akal adalah plat cutting di bagian bawah untuk menutup pandangan dan kaca di bagian atas untuk meneruskan cahaya. Perbandingan bagian plat dan kaca disesuaikan jenis pekerjaan, apakah ruang rapat, area staf, atau ruang pimpinan. Kirim denah dan foto ruangan ke WhatsApp Sriwijaya Grafika 0852-1511-1125 untuk menghitung kebutuhan panel dan rangkanya."
-published: false
+published: true
 faq:
   - question: "Berapa perbandingan plat dan kaca yang ideal untuk partisi kantor?"
     answer: "Untuk area staf, plat sekitar tujuh puluh sentimeter dari lantai lalu kaca sampai atas memberi privasi duduk sekaligus cahaya. Untuk ruang rapat, plat bisa lebih tinggi agar layar dan dokumen tidak terlihat dari luar. Untuk ruang pimpinan, kombinasi plat dua pertiga dan kaca sepertiga memberi kesan tegas tanpa membuat ruangan pengap."

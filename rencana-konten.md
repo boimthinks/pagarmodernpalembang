@@ -79,6 +79,34 @@ Fokus: sudut teknis yang belum disentuh artikel lama, bukan ulangan motif.
 
 ---
 
+## Batch 3 — Jadwal, Aturan Cluster, dan Keamanan Lansia (Draft 10 Desember 2026)
+
+Fokus: tiga sudut yang belum ada di arsip, yaitu waktu produksi, aturan
+perumahan cluster, dan keselamatan penghuni lanjut usia.
+
+- [x] `lama-pengerjaan-pagar-plat-cutting-palembang` — Lama Pengerjaan Pagar
+      Plat Cutting Laser Palembang (label `blog`, topik `panduan`). Keyword
+      utama: lama pembuatan pagar laser cutting, proses pengerjaan pagar plat
+      cutting. Sudut bahasan: urutan survei sampai pasang, waktu cutting,
+      pengecatan epoxy, dan faktor yang memperpanjang jadwal. Tanggal rencana
+      10 Desember 2026.
+- [x] `aturan-pagar-perumahan-cluster-palembang` — Pagar Perumahan Cluster
+      Palembang dan Aturan Tinggi (label `pagar`, topik `panduan`). Keyword
+      utama: aturan pagar perumahan cluster, tinggi pagar cluster. Sudut
+      bahasan: batas tinggi dari muka jalan, warna seragam, bukaan fasad, dan
+      pengajuan gambar ke pengelola. Tanggal rencana 11 Desember 2026.
+- [x] `railing-tangga-ramah-lansia-palembang` — Railing Tangga Ramah Lansia
+      untuk Rumah Dua Lantai (label `railing`, topik `tips`). Keyword utama:
+      railing tangga untuk lansia, tinggi handrail tangga. Sudut bahasan:
+      tinggi dan diameter gagang, jarak kisi, pencahayaan, permukaan anti
+      licin, dan perbaikan tanpa bongkar tangga. Tanggal rencana 12 Desember
+      2026.
+
+> Ketiga draft ditulis dengan `published: false`, gambar menunggu generate
+> Google Flow, dan prompt sudah masuk `_workflow/inbox-gambar/ANTREAN.md`.
+
+---
+
 ## Catatan Anti-Kanibalisasi
 
 - `laserindopalembang.com` memegang topik jasa maklon: harga per meter plat
