@@ -4,13 +4,13 @@ titleSeo: "Berapa Lama Pembuatan Pagar Plat Cutting di Palembang"
 tipe: "artikel"
 label_produk: "blog"
 excerpt: "Pagar plat cutting di Palembang butuh tujuh sampai empat belas hari kerja. Ini urutan prosesnya, dari survei, cutting laser, cat epoxy, sampai pemasangan."
-date: "10 Desember 2026"
+date: "11 Desember 2026"
 topik: "panduan"
 imgurl: "/blog/lama-pengerjaan-pagar-plat-cutting-palembang_poco.webp"
 imgalt: "Pagar plat cutting laser setengah jadi di workshop Palembang sebelum masuk tahap pengecatan epoxy"
 pengantar: "Pertanyaan pertama yang masuk ke WhatsApp biasanya bukan soal motif, melainkan soal waktu. Pemilik rumah ingin tahu apakah pagar bisa berdiri sebelum rumah ditempati atau sebelum acara keluarga. Jawaban yang jujur tidak bisa satu angka untuk semua pesanan, karena panjang pagar, kerapatan motif, dan antrean workshop ikut menentukan. Untuk pagar rumah di Palembang, rentang yang realistis adalah tujuh sampai empat belas hari kerja setelah gambar kerja disetujui. Hitungan itu memakai hari kerja, bukan hari kalender, dan belum termasuk waktu tunggu cor rel kalau Anda memesan gerbang geser."
 kesimpulan: "Rencanakan pemesanan tiga sampai empat minggu sebelum tanggal pasang yang Anda inginkan. Sisakan waktu untuk persetujuan gambar, pengecatan yang butuh tiga sampai empat hari, dan pengeringan cor rel gerbang selama dua puluh empat jam. Pagar plat cutting bukan pekerjaan yang bisa dikejar di tahap akhir, karena cat epoxy butuh waktu kering antar lapis. Kirim ukuran dan foto lokasi ke WhatsApp Sriwijaya Grafika 0852-1511-1125 untuk mendapatkan jadwal yang lebih pasti sesuai antrean workshop Talang Jambe."
-published: false
+published: true
 faq:
   - question: "Berapa lama pembuatan pagar plat cutting untuk rumah selebar enam meter?"
     answer: "Untuk pagar enam sampai delapan meter persegi dengan motif sedang, jadwal yang biasa kami pakai adalah tujuh sampai sepuluh hari kerja. Rinciannya sekitar dua hari untuk survei dan gambar kerja, satu hari cutting, dua sampai tiga hari perakitan dan las, tiga sampai empat hari pengecatan, lalu satu sampai dua hari pemasangan di lokasi."
