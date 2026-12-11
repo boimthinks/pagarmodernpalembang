@@ -90,6 +90,6 @@ Periksa bagian bawah panel untuk melihat tanda karat berupa bintik cokelat. Bint
 
 Untuk balkon dengan anak, periksa juga apakah ada benda yang bisa dipakai memanjat, seperti pot besar, kotak penyimpanan, atau kursi lipat. Benda-benda ini sering diletakkan di balkon tanpa menyadari efeknya.
 
-Panduan keamanan railing secara lebih luas, termasuk tangga, bisa dibaca di artikel [standar aman railing tangga dan balkon](/railing/standar-aman-railing-tangga-dan-balkon-palembang/).
+Panduan keamanan railing secara lebih luas, termasuk tangga, bisa dibaca di artikel [standar aman railing tangga dan balkon](/blog/standar-aman-railing-tangga-dan-balkon-palembang/).
 
 Untuk melihat pilihan model, lihat halaman [pagar balkon plat cutting](/balkon/) dan [motif laser cutting](/motif-laser-cutting/) di situs ini. Kalau balkon Anda dipakai anak setiap hari, sampaikan kondisi itu sejak awal agar motif yang dipilih tidak hanya indah, tetapi juga aman dipakai bertahun-tahun.
