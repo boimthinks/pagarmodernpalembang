@@ -4,13 +4,13 @@ titleSeo: "Aturan Pagar Perumahan Cluster Palembang dan Solusinya"
 tipe: "artikel"
 label_produk: "pagar"
 excerpt: "Banyak cluster membatasi tinggi pagar 1,2 sampai 1,5 meter dan menuntut warna seragam. Ini cara menyesuaikan pagar plat cutting tanpa kehilangan privasi."
-date: "11 Desember 2026"
+date: "12 Desember 2026"
 topik: "panduan"
 imgurl: "/blog/aturan-pagar-perumahan-cluster-palembang_poco.webp"
 imgalt: "Pagar plat cutting laser berwarna seragam di depan rumah cluster Palembang dengan motif kisi rapat"
 pengantar: "Rumah di kawasan cluster Palembang punya satu hal yang tidak dimiliki rumah di jalan kampung, yaitu aturan tetangga. Pagar yang terlalu tinggi, terlalu solid, atau warnanya beda sendiri bisa berujung surat teguran dari pengelola. Masalahnya, aturan itu jarang dibaca sebelum orang memesan pagar. Artikel ini membahas batas yang umum dipakai pengelola, lalu cara memenuhi aturan itu dengan pagar plat cutting yang tetap enak dilihat dan tetap memberi rasa aman. Semua angka di bawah adalah patokan lapangan yang sering kami temui di Sukarami dan Alang-Alang Lebar, bukan kutipan peraturan resmi, karena setiap cluster punya panduan sendiri."
 kesimpulan: "Sebelum memotong plat, minta salinan aturan pagar dari pengelola cluster dan ukur tinggi bidang fasad dari muka jalan, bukan dari lantai carport. Batas yang paling sering dipakai adalah 1,2 sampai 1,5 meter dengan warna seragam, dan itu masih bisa dipenuhi pagar plat cutting asalkan bukaan motif dijaga di kisaran lima puluh sampai tujuh puluh persen. Kirim gambar kerja ke pengelola lebih dulu, baru ke workshop. Konsultasi desain dan penyesuaian warna bisa dilakukan lewat WhatsApp Sriwijaya Grafika 0852-1511-1125 sebelum gambar dikunci."
-published: false
+published: true
 faq:
   - question: "Berapa tinggi pagar yang biasanya diizinkan di perumahan cluster?"
     answer: "Patokan yang paling sering kami temui adalah 1,2 sampai 1,5 meter untuk pagar di batas depan rumah, diukur dari muka jalan. Sebagian cluster memberi tambahan kisi di atas batas itu asalkan bersifat transparan. Angka pastinya berbeda antar perumahan, jadi salinan aturan pengelola tetap yang menentukan."

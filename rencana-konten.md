@@ -114,3 +114,23 @@ perumahan cluster, dan keselamatan penghuni lanjut usia.
   situs ini tidak boleh mengulang sudut itu, cukup menautkan ke sana.
 - `sriwijayagrafika.com` memegang topik korporat dan percetakan. Artikel pagar,
   pintu, kanopi, dan railing tetap di situs ini.
+
+---
+
+## Batch 2 — Desember 2026 (4 Artikel)
+
+- [x] `talang-saluran-air-gerbang-geser-palembang` — Talang dan Saluran Air di
+      Bawah Gerbang Geser Palembang (label `pintu`, topik `tips`). Draft 13
+      Desember 2026.
+- [x] `sambungan-las-baut-pagar-plat-cutting-palembang` — Sambungan Las atau
+      Baut pada Pagar Plat Cutting Palembang (label `pagar`, topik `panduan`).
+      Draft 14 Desember 2026.
+- [x] `titik-lampu-taman-listrik-pilar-pagar-palembang` — Titik Lampu Taman dan
+      Listrik di Pilar Pagar Palembang (label `pagar`, topik `panduan`). Draft
+      15 Desember 2026.
+- [x] `pagar-minimalis-rumah-sewa-kontrakan-palembang` — Pagar Minimalis untuk
+      Rumah Sewa dan Kontrakan Palembang (label `pagar`, topik `tips`). Draft
+      16 Desember 2026.
+
+Keempat draft memakai `published: false` dan belum punya berkas gambar di
+`public/blog/`. Prompt gambar tercatat di `_workflow/inbox-gambar/ANTREAN.md`.

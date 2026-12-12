@@ -10,7 +10,7 @@ imgurl: "/blog/railing-tangga-ramah-lansia-palembang_poco.webp"
 imgalt: "Railing tangga plat cutting dengan gagang kayu bulat yang nyaman untuk orang tua di rumah Palembang"
 pengantar: "Orang tua jarang mengeluh soal tangga yang licin atau railing yang goyah. Mereka hanya mengurangi frekuensi naik ke lantai dua, lalu diam-diam memindahkan kamar ke bawah. Perubahan itu biasanya baru disadari setelah ada kejadian. Railing tangga yang ramah lansia bukan railing yang paling mahal, melainkan railing yang gagangnya bisa digenggam penuh, ketinggiannya pas, dan celahnya tidak memberi ruang untuk kaki terselip. Patokan di bawah ini kami pakai saat memasang railing plat cutting di rumah-rumah Palembang yang dihuni tiga generasi."
 kesimpulan: "Tiga angka yang paling menentukan adalah tinggi gagang delapan puluh lima sampai sembilan puluh sentimeter, diameter pegangan tiga koma dua sampai empat sentimeter, dan jarak kisi tidak lebih dari sepuluh sentimeter. Selebihnya soal pencahayaan dan permukaan anak tangga yang tidak licin. Kalau tangga di rumah Anda punya gagang di satu sisi saja, menambah railing di sisi seberang biasanya lebih murah dan lebih berguna daripada mengganti seluruh railing. Kirim foto tangga dan ukurannya ke WhatsApp Sriwijaya Grafika 0852-1511-1125 untuk perhitungan yang sesuai kondisi rumah."
-published: false
+published: true
 faq:
   - question: "Berapa tinggi gagang railing yang ideal untuk orang tua?"
     answer: "Delapan puluh lima sampai sembilan puluh sentimeter diukur vertikal dari ujung anak tangga. Kalau di rumah juga ada anak kecil, sembilan puluh sentimeter masih aman untuk keduanya. Gagang yang terlalu rendah membuat lansia membungkuk, sedangkan gagang di atas seratus sentimeter sulit dijangkau tanpa mengangkat bahu."
