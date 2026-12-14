@@ -4,13 +4,13 @@ titleSeo: "Pagar Samping Rumah Sempit di Palembang dan Modelnya"
 tipe: "artikel"
 label_produk: "pagar"
 excerpt: "Gang samping selebar 90 sentimeter tetap bisa dipagari tanpa mengorbankan jalur utilitas. Ini pilihan model, arah bukaan, dan ketebalan platnya."
-date: "13 Desember 2026"
+date: "14 Desember 2026"
 topik: "panduan"
 imgurl: "/blog/pagar-samping-rumah-sempit-palembang.webp"
 imgalt: "Pagar plat cutting laser sempit di gang samping rumah Palembang dengan motif kisi vertikal"
 pengantar: "Pagar samping jarang masuk daftar keinginan saat orang membangun rumah. Yang lebih dulu dipikirkan adalah pagar depan, kanopi carport, lalu pintu gerbang. Padahal gang samping inilah yang paling sering jadi jalan masuk orang asing, tempat menyimpan drum bekas, dan jalur selang AC yang dipasang tukang secara asal. Lebarnya biasanya hanya 90 sampai 150 sentimeter, dan di situlah masalahnya muncul. Pagar yang terlalu tebal menghabiskan ruang gerak, pagar yang terlalu rapat memutus sirkulasi udara, sedangkan pagar yang dibiarkan terbuka membuat meteran listrik dan keran air tidur di luar pengawasan. Artikel ini membahas cara mengukur gang samping lebih dulu, lalu memilih model pagar plat cutting yang benar-benar masuk ukuran."
 kesimpulan: "Untuk gang samping, ukuran bersih lebih penting daripada tampilan. Sisakan minimal enam puluh sentimeter ruang gerak setelah pagar terpasang, pilih daun tunggal yang membuka ke dalam halaman, dan pakai plat 1,4 sampai 1,8 milimeter dengan rangka hollow galvanis supaya tidak melengkung. Jalur meteran listrik dan keran air dibuat sebagai pintu kecil terpisah, bukan dibiarkan di balik panel yang dibaut mati. Kalau gang Anda lebar kurang dari satu meter, kirim ukuran dan foto dari kedua ujung ke WhatsApp Sriwijaya Grafika 0852-1511-1125 sebelum memesan, karena model yang muat di gang tetangga belum tentu muat di gang Anda."
-published: false
+published: true
 faq:
   - question: "Berapa lebar gang samping yang masih layak dipagari?"
     answer: "Mulai dari sekitar sembilan puluh sentimeter masih bisa, asalkan memakai daun tunggal dan rangka yang tidak terlalu tebal. Di bawah ukuran itu, pagar dorong mulai menyulitkan gerak tubuh, dan pilihan yang lebih masuk akal adalah pagar dengan satu daun kecil ditambah panel mati yang dibaut ke tiang."
