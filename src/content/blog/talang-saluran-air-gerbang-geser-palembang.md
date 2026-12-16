@@ -4,13 +4,13 @@ titleSeo: "Talang dan Saluran Air di Bawah Gerbang Geser Palembang"
 tipe: "artikel"
 label_produk: "pintu"
 excerpt: "Genangan di bawah gerbang geser mempercepat karat rel dan membuat roda macet. Ini cara menata talang, kemiringan lantai, dan saluran buangan di Palembang."
-date: "13 Desember 2026"
+date: "16 Desember 2026"
 topik: "tips"
 imgurl: "/blog/talang-saluran-air-gerbang-geser-palembang_poco.webp"
 imgalt: "Saluran air dan talang di bawah gerbang geser plat cutting di halaman rumah Palembang"
 pengantar: "Gerbang geser yang macet biasanya disalahkan pada roda atau rel yang murah. Padahal penyebab paling sering ada di lantai, yaitu genangan air yang dibiarkan mengendap di bawah rel setiap kali hujan. Air yang menggenang mempercepat karat, membawa pasir ke jalur rel, dan membuat roda berputar di lumpur. Artikel ini membahas cara menata talang dan saluran air di bawah gerbang sejak pekerjaan lantai, bukan setelah gerbang terpasang."
 kesimpulan: "Rel gerbang geser sebaiknya tidak pernah tergenang. Beri kemiringan lantai menjauh dari rel, buat saluran buangan yang mengalir ke halaman atau got, dan angkat dudukan rel sekitar satu sentimeter dari permukaan. Perawatan paling murah adalah membersihkan pasir di jalur rel setelah hujan deras. Kirim foto kondisi lantai depan rumah ke WhatsApp Sriwijaya Grafika 0852-1511-1125 sebelum tiang dicor agar posisi talang dan rel bisa dihitung bersama."
-published: false
+published: true
 faq:
   - question: "Mengapa rel gerbang geser cepat berkarat di Palembang?"
     answer: "Karena rel berada di titik terendah halaman dan menjadi tempat berkumpulnya air hujan. Air yang menggenang di jalur rel bertahan lama karena tidak mengalir ke mana-mana. Karat muncul dari sisi rel yang bersentuhan langsung dengan air, dan roda yang berjalan di atasnya ikut aus lebih cepat."
