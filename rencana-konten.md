@@ -134,3 +134,20 @@ perumahan cluster, dan keselamatan penghuni lanjut usia.
 
 Keempat draft memakai `published: false` dan belum punya berkas gambar di
 `public/blog/`. Prompt gambar tercatat di `_workflow/inbox-gambar/ANTREAN.md`.
+
+---
+
+## Batch 3 — Desember 2026 (3 Artikel Tambahan)
+
+- [x] `balkon-plat-cutting-pot-tanaman-drainase-palembang` — Balkon Plat Cutting
+      dengan Pot Tanaman dan Drainase Teras (label `balkon`, topik `tips`).
+      Draft 17 Desember 2026.
+- [x] `partisi-lipat-geser-plat-cutting-ruang-keluarga` — Partisi Lipat dan
+      Geser Plat Cutting Ruang Keluarga (label `partisi`, topik `panduan`).
+      Draft 18 Desember 2026.
+- [x] `pintu-samping-servis-plat-cutting-rumah-palembang` — Pintu Samping dan
+      Servis Plat Cutting Rumah Palembang (label `pintu`, topik `panduan`).
+      Draft 19 Desember 2026.
+
+Ketiga draft memakai `published: false` dengan `imgurl` `/blog/<slug>.webp`,
+prompt gambar tercatat di `_workflow/inbox-gambar/ANTREAN.md`.
