@@ -4,13 +4,13 @@ titleSeo: "Sambungan Las atau Baut pada Pagar Plat Cutting Palembang"
 tipe: "artikel"
 label_produk: "pagar"
 excerpt: "Las dan baut punya peran berbeda pada pagar plat cutting. Ini bagian yang harus dilas, bagian yang sebaiknya dibaut, dan kesalahan yang membuat sambungan cepat lepas."
-date: "14 Desember 2026"
+date: "17 Desember 2026"
 topik: "panduan"
 imgurl: "/blog/sambungan-las-baut-pagar-plat-cutting-palembang_poco.webp"
 imgalt: "Sambungan las dan baut pada rangka pagar plat cutting di workshop Palembang"
 pengantar: "Saat melihat pagar baru, orang biasanya memperhatikan motifnya, bukan sambungannya. Padahal sambungan adalah bagian yang menentukan apakah pagar masih tegak setelah sepuluh tahun. Ada sambungan yang sebaiknya dilas penuh, ada yang justru harus dibaut agar bisa dibongkar tanpa merusak plat. Salah menempatkan keduanya membuat pagar sulit dirawat atau cepat goyang."
 kesimpulan: "Sambungan struktural seperti rangka utama dan penguat diagonal sebaiknya dilas penuh, sementara panel motif dan komponen yang mungkin diganti lebih baik dibaut atau dilas titik. Bagian dalam sambungan wajib dicat agar tidak berkarat dari dalam. Kalau Anda sedang menyusun gambar kerja pagar, kirim detail sambungan dan ketebalan platnya ke WhatsApp Sriwijaya Grafika 0852-1511-1125 agar tidak ada titik yang dikorbankan."
-published: false
+published: true
 faq:
   - question: "Apakah pagar plat cutting boleh seluruhnya dibaut?"
     answer: "Boleh untuk pagar yang jarang dibongkar dan berada di area teduh, tetapi kurang tepat untuk pagar di tepi jalan yang menahan getaran kendaraan. Baut yang tidak dikencangkan ulang secara berkala akan longgar, dan sambungan yang longgar membuat seluruh rangka bergoyang. Pagar yang seluruhnya dibaut juga menuntut lubang yang presisi, karena lubang yang terlalu besar membuat rangka bergeser."
