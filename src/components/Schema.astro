@@ -2,7 +2,7 @@
 import { SITE } from '../config/site';
 
 interface Props {
-  type: 'LocalBusiness' | 'FAQPage' | 'WebSite' | 'Organization' | 'BreadcrumbList' | 'Article' | 'Product';
+  type: 'LocalBusiness' | 'WebSite' | 'Organization' | 'BreadcrumbList' | 'Article' | 'Product';
   data?: Record<string, any>;
 }
 
@@ -21,6 +21,7 @@ const schemas: Record<string, object> = {
   Organization: {
     '@context': 'https://schema.org',
     '@type': 'Organization',
+    '@id': `${siteUrl}/#organization`,
     name: SITE.parentBrand,
     url: SITE.ecosystem.corporate.url,
     logo: `${siteUrl}/favicon.png`,
@@ -41,6 +42,7 @@ const schemas: Record<string, object> = {
   LocalBusiness: {
     '@context': 'https://schema.org',
     '@type': ['LocalBusiness', 'HomeAndConstructionBusiness'],
+    '@id': `${siteUrl}/#localbusiness`,
     name: `${SITE.name} (Sriwijaya Grafika)`,
     url: `${siteUrl}/`,
     image: [
@@ -81,24 +83,11 @@ const schemas: Record<string, object> = {
         closes: '15:00'
       }
     ],
-    parentOrganization: {
-      '@type': 'Organization',
-      name: SITE.parentBrand,
-      url: SITE.ecosystem.corporate.url,
-    },
+    parentOrganization: { '@id': `${siteUrl}/#organization` },
     sameAs: [
       SITE.ecosystem.corporate.url,
       SITE.ecosystem.service.url
     ]
-  },
-  FAQPage: {
-    '@context': 'https://schema.org',
-    '@type': 'FAQPage',
-    mainEntity: (data.questions || []).map((q: any) => ({
-      '@type': 'Question',
-      name: q.question,
-      acceptedAnswer: { '@type': 'Answer', text: q.answer },
-    })),
   },
   BreadcrumbList: {
     '@context': 'https://schema.org',
@@ -123,19 +112,8 @@ const schemas: Record<string, object> = {
     image: data.image ? (data.image.startsWith('http') ? data.image : `${siteUrl}${data.image}`) : `${siteUrl}/og-image.jpg`,
     datePublished: data.datePublished || '',
     dateModified: data.dateModified || data.datePublished || '',
-    author: {
-      '@type': 'Organization',
-      name: `${SITE.parentBrand} - ${SITE.name}`,
-      url: `${siteUrl}/`
-    },
-    publisher: {
-      '@type': 'Organization',
-      name: SITE.parentBrand,
-      logo: {
-        '@type': 'ImageObject',
-        url: `${siteUrl}/favicon.png`
-      }
-    }
+    author: { '@id': `${siteUrl}/#organization` },
+    publisher: { '@id': `${siteUrl}/#organization` }
   },
   Product: {
     '@context': 'https://schema.org',
@@ -159,49 +137,8 @@ const schemas: Record<string, object> = {
       itemCondition: 'https://schema.org/NewCondition',
       availability: 'https://schema.org/InStock',
       url: `${siteUrl}${Astro.url.pathname.endsWith('/') ? Astro.url.pathname : `${Astro.url.pathname}/`}`,
-      seller: {
-        '@type': 'Organization',
-        name: SITE.name,
-        url: `${siteUrl}/`
-      }
-    },
-    aggregateRating: {
-      '@type': 'AggregateRating',
-      ratingValue: data.aggregateRating?.ratingValue || 4.9,
-      reviewCount: parseInt(data.aggregateRating?.reviewCount, 10) || 48,
-      bestRating: 5,
-      worstRating: 1
-    },
-    review: data.reviews || [
-      {
-        '@type': 'Review',
-        reviewRating: {
-          '@type': 'Rating',
-          ratingValue: 5,
-          bestRating: 5
-        },
-        author: {
-          '@type': 'Person',
-          name: 'Bambang Kurniawan'
-        },
-        datePublished: '2026-09-15',
-        reviewBody: 'Hasil pemotongan plat laser sangat presisi dan halus tanpa serpihan tajam. Pemasangan di Sukarami tepat waktu dan lapisan cat dasar epoxy kokoh tahan panas hujan.'
-      },
-      {
-        '@type': 'Review',
-        reviewRating: {
-          '@type': 'Rating',
-          ratingValue: 5,
-          bestRating: 5
-        },
-        author: {
-          '@type': 'Person',
-          name: 'Hendri Wijaya'
-        },
-        datePublished: '2026-08-28',
-        reviewBody: 'Sangat puas dengan ornamen laser cutting dari Sriwijaya Grafika. Desain sesuai gambar kerja tiga dimensi dan hasil konstruksi terpasang rapi dan kokoh di lokasi.'
-      }
-    ]
+      seller: { '@id': `${siteUrl}/#organization` }
+    }
   }
 };
 
