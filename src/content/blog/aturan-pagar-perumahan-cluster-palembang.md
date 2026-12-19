@@ -48,6 +48,13 @@ Cara mengukur ini sering keliru. Yang diukur adalah tinggi pagar dari permukaan 
 
 Sebagian cluster memberi kelonggaran berupa kisi transparan di atas batas tinggi. Kisi ini dihitung berbeda karena pandangan masih tembus. Tanyakan dulu apakah kelonggaran itu berlaku, jangan menganggapnya otomatis.
 
+| Ketentuan pengelola | Patokan yang sering ditemui | Catatan |
+|---|---|---|
+| Tinggi pagar | 1,2 sampai 1,5 meter diukur dari muka jalan | Kalau halaman ditinggikan, pagar terbaca lebih tinggi dari sisi jalan |
+| Kisi transparan | Sebagian cluster mengizinkan di atas batas tinggi | Tanyakan dulu apakah kelonggaran berlaku |
+| Warna | Satu kode warna, misalnya hitam doff, abu tua, atau putih tulang | Pakai cat epoxy primer dan cat akhir tahan ultraviolet |
+| Bukaan fasad | Bukaan 50 sampai 70 persen, atau bidang rapat di bagian bawah | Bidang solid penuh sering ditolak |
+
 ## Warna seragam dan cara menyiasatinya
 
 Warna adalah bagian aturan yang paling sering disebut, dan paling mudah dipenuhi.

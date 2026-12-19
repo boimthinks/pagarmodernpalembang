@@ -44,6 +44,14 @@ Jalur lampu dan jalur stopkontak sebaiknya dipisahkan. Stopkontak menanggung beb
 
 Pipa jalur sebaiknya dipasang dengan kemiringan sedikit ke arah luar, sehingga kalau ada air masuk, air mengalir keluar dan tidak menggenang di dalam pipa.
 
+| Bagian | Ketentuan | Alasan |
+|---|---|---|
+| Jalur lampu | Satu pipa, beban tetap | Mudah ditelusuri dan diganti |
+| Jalur stopkontak | Pipa tambahan terpisah, pengaman sendiri | Peralatan luar ruang bisa menarik arus lebih besar |
+| Posisi kotak sambungan | Sisi dalam pilar, 30 sampai 40 sentimeter dari tanah | Terlindung cipratan dan tidak terlihat dari jalan |
+| Pemasukan kabel | Dari bawah kotak sambungan | Air menetes di luar kotak, bukan masuk ke dalam |
+| Perlindungan | Pipa ditanam sebelum cor, miring ke arah luar | Kabel terlindung dan bisa ditarik ulang |
+
 ## Posisi kotak sambungan
 
 Kotak sambungan adalah titik paling rawan. Air masuk ke kotak melalui celah penutup dan celah masuk kabel.

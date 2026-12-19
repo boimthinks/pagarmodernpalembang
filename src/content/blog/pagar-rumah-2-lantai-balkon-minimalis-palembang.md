@@ -48,6 +48,13 @@ Pagar lantai dasar menjadi garis depan rumah. Ia menerima gesekan dari kendaraan
 
 Railing balkon menerima beban yang berbeda. Ia menahan dorongan tubuh dan tiupan angin, tetapi tidak bergesekan dengan benda. Plat satu koma lima sampai satu koma delapan milimeter sudah memadai, dan lebih ringan untuk rangka di lantai atas.
 
+| Aspek | Pagar lantai dasar | Railing balkon lantai atas |
+|---|---|---|
+| Ketebalan plat | 2,0 sampai 2,4 milimeter | 1,5 sampai 1,8 milimeter |
+| Beban atau gesekan | Gesekan kendaraan, senggolan barang, hentakan pintu gerbang | Dorongan tubuh dan tiupan angin |
+| Kerapatan motif | Bukaan 20 sampai 30 persen | Bukaan 40 sampai 50 persen |
+| Alasan | Menghadap jalan, privasi lebih tinggi | Berada lebih tinggi, pandangan dari jalan terhalang sudut pandang |
+
 ## Komposisi Motif yang Paling Aman
 
 Aturan yang kami pakai di workshop sederhana. Satu motif utama, satu motif pendukung, dan satu bidang kosong.

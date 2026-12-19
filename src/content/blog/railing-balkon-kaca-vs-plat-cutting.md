@@ -28,6 +28,14 @@ Kaca dan plat cutting menyelesaikan masalah yang sama dengan cara berlawanan. Ka
 
 Bagi sebagian pemilik rumah di Palembang, balkon adalah tempat menikmati udara sore sambil melihat jalan. Bagi yang lain, balkon adalah tempat menjemur atau menyimpan pot tanaman tanpa ingin dilihat tetangga. Kebutuhan yang berbeda ini akan menghasilkan pilihan yang berbeda, dan tidak ada yang salah.
 
+| Aspek | Kaca tempered | Plat cutting |
+|---|---|---|
+| Pandangan | Transparan, pandangan tembus | Membatasi pandangan; bukaan sekitar 30 persen menghalangi pandangan langsung dari jalan |
+| Beban angin | Menahan angin di seluruh permukaan, gaya diteruskan ke tiang dan balok beton | Angin melewati celah motif, beban tiang lebih kecil, timbul suara desis saat angin kencang |
+| Perawatan | Debu dan noda kerak, dibersihkan dua minggu sekali | Lebih longgar, hanya cat di sela motif yang perlu diperhatikan |
+| Pengaman anak | Tidak bisa dipanjat, jarak antar tiang maksimal 10 sentimeter | Pakai motif tanpa pijakan, bagian bawah kisi rapat vertikal |
+| Biaya awal | Lebih mahal untuk tebal dan pengikat stainless | Lebih rendah untuk bentang yang sama |
+
 ## Beban Angin pada Balkon Terbuka
 
 Balkon lantai dua menerima angin lebih kencang dibanding pagar di tanah, karena posisinya lebih tinggi dan sering tidak terlindung bangunan lain.

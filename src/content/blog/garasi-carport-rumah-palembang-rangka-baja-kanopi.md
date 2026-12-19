@@ -38,6 +38,13 @@ Kemiringan minimal yang kami pakai adalah lima derajat. Untuk bentang di atas li
 
 Arah kemiringan juga perlu dipikirkan. Buang air ke halaman sendiri, bukan ke halaman tetangga. Kalau lahan memaksa air mengalir ke sisi tetangga, talang menjadi wajib, bukan pilihan.
 
+| Kendaraan atau bentang | Ukuran yang disarankan | Catatan |
+|---|---|---|
+| Mobil keluarga biasa | Tinggi bersih 3 meter | Diukur dari lantai ke bagian bawah rangka, bukan ke permukaan atap |
+| Pikap atau van | Tinggi bersih 3,5 meter | Kendaraan lebih tinggi |
+| Bentang sampai 5 meter | Kemiringan atap minimal 5 derajat | Kemiringan terlalu kecil membuat air menggenang |
+| Bentang di atas 5 meter | Kemiringan atap 7 sampai 10 derajat | Air punya lebih banyak jalur menuju talang |
+
 <img
   src="/blog/garasi-carport-rumah-palembang-rangka-baja-kanopi_poco.webp"
   alt="Garasi carport rumah Palembang dengan rangka baja kanopi dan plafon plat cutting laser"

@@ -30,6 +30,14 @@ Baja ringan dibuat dari pelat baja tipis yang dibentuk menjadi profil C atau kan
 
 Perbedaan cara sambung inilah yang paling menentukan. Rangka las bisa dibentuk mengikuti kondisi lahan yang tidak simetris, sementara baja ringan lebih kaku pada pola yang sudah standar.
 
+| Aspek | Baja ringan | Besi hollow |
+|---|---|---|
+| Profil dan sambungan | Profil C atau kanal, baut self drilling, tanpa las | Baja karbon kotak berongga, disambung las |
+| Perlindungan | Lapisan zincalume; lubang baut dan bekas potong rawan karat | Cat dasar epoxy dan cat akhir; sambungan las rawan karat bila cat dasar tidak rapi |
+| Penambahan pengaku | Pakai bracket dan baut khusus karena las merusak lapisan anti karat | Bisa dilas di lokasi |
+| Pemasangan | Sekitar 1 sampai 2 hari, tanpa tukang las | Butuh pengelasan |
+| Cocok untuk | Bentang 3 sampai 4 meter dengan penutup spandek atau solarflat tanpa plafon berat, serta kanopi tambahan di belakang rumah | Tampak depan dengan plafon plat cutting dan lampu |
+
 ## Beban Atap yang Harus Dihitung Lebih Dulu
 
 Sebelum memilih material, hitung dulu apa yang akan ditanggung rangka. Carport dengan penutup spandek ringan hampir tidak membebani rangka. Carport dengan kaca tempered dan plafon plat cutting laser membebani rangka dua sampai tiga kali lebih besar.

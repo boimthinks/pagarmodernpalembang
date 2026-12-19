@@ -76,6 +76,12 @@ Kalau halaman terlalu pendek untuk ruang parkir daun gerbang, pilihan geser otom
 
 Gerbang lipat menjadi jalan tengah untuk lahan sempit dengan kemiringan ringan. Daunnya tidak memerlukan rel panjang, tetapi engsel dan roda atasnya harus kokoh karena seluruh beban bertumpu di sisi tiang.
 
+| Kondisi lahan | Pilihan yang masuk akal | Alasan |
+|---|---|---|
+| Halaman terlalu pendek untuk ruang parkir daun | Gerbang lipat atau gerbang dorong | Pilihan geser hilang karena tidak ada ruang parkir daun |
+| Kemiringan tepat di jalur rel dan sulit diatasi pengganjal | Gerbang dorong dua daun | Tidak memakai rel bawah |
+| Lahan sempit dengan kemiringan ringan | Gerbang lipat | Tidak butuh rel panjang, tetapi engsel dan roda atas harus kokoh |
+
 Di situs ini sudah dibahas perbandingan [pintu gerbang dorong dan lipat](/pintu/pintu-gerbang-laser-cutting-dorong-vs-lipat/) bila Anda ingin mempertimbangkan model selain geser.
 
 ## Pemeriksaan setelah pemasangan

@@ -54,6 +54,12 @@ Ruang pimpinan biasanya menghadap lorong utama. Kombinasi plat dengan motif yang
 
 Untuk ruang yang berhubungan langsung dengan area tunggu, bagian kaca sebaiknya tidak terlalu rendah agar pengunjung tidak melihat langsung ke dalam ruang kerja.
 
+| Ruangan | Susunan plat dan kaca | Alasan |
+|---|---|---|
+| Area staf | Plat 70 sentimeter lalu kaca sampai atas | Privasi visual saat duduk, ruangan tetap terang |
+| Ruang rapat | Bagian plat lebih tinggi, kaca sempit di bagian atas | Privasi lebih tinggi untuk dokumen dan proyeksi, ruangan tidak terlalu gelap |
+| Ruang pimpinan | Plat bermotif lebih rapat di bawah, kaca bening di sisi dalam | Kesan tegas tanpa menutup komunikasi |
+
 ## Memilih motif yang tidak mengganggu konsentrasi
 
 Motif pada partisi kantor sebaiknya tidak terlalu ramai.

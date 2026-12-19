@@ -56,6 +56,15 @@ Padahal, gerbang manual yang dirancang benar bisa didorong dengan satu tangan. R
 
 Gerbang manual juga lebih tahan terhadap salah pakai. Tidak ada sensor yang bisa keliru membaca halangan, tidak ada remot yang tertinggal di dalam mobil, dan tidak ada motor yang perlu dilindungi dari rembesan air. Untuk rumah yang dihuni orang tua atau keluarga yang jarang keluar masuk mobil, manual sering menjadi pilihan paling tenang.
 
+| Aspek | Gerbang otomatis | Gerbang manual |
+|---|---|---|
+| Penggerak | Motor geser di rel gigi | Didorong tangan, satu tangan bila rel dan roda benar |
+| Listrik | Butuh daya, ada pelepas manual saat padam; baterai cadangan opsional | Tidak butuh listrik |
+| Suara | Motor rel gigi bersuara nyaring, terdengar sampai tiga rumah di gang sempit | Tidak bersuara mesin |
+| Perawatan | Pelumasan rel, pemeriksaan motor setiap 6 bulan, baterai cadangan | Pembersihan rel dan pengecekan baut roda 1 sampai 2 kali setahun |
+| Kebutuhan daun | Daun harus kaku agar getaran tidak merusak motor dan pinion | Daun lentur hanya membuat dorongan terasa berat |
+| Cocok untuk | Pemilik yang sering keluar masuk mobil | Rumah dengan penghuni orang tua atau yang jarang berkendara |
+
 ## Ketebalan Plat yang Aman untuk Kedua Sistem
 
 Penggeraknya tidak harus otomatis. Motor otomatis dan sistem manual sama-sama memakai daun plat dan rangka yang sama, karena keduanya hanya menyentuh [pintu gerbang plat cutting](/pintu/) di sisi rel dan roda. Yang berubah hanyalah cara daun gerbang bergerak, bukan kekuatannya.

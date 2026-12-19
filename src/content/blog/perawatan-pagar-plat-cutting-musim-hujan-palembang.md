@@ -66,6 +66,14 @@ Setiap bulan pada musim hujan, periksa bagian bawah panel dan sela motif utama. 
 
 Untuk sisi pagar yang menghadap angin dan hujan sekaligus, jadwalnya diperketat menjadi setiap dua bulan pada musim hujan. Sisi yang terlindung atap cukup dua kali setahun.
 
+| Bagian atau kondisi | Frekuensi | Tindakan |
+|---|---|---|
+| Bagian bawah panel dan sela motif utama pada musim hujan | Setiap bulan | Periksa dan bersihkan |
+| Seluruh permukaan, termasuk sisi belakang | Setiap 3 bulan | Periksa dan bersihkan |
+| Sambungan las dan baut pengikat tiang | Setiap tahun | Periksa, tambal bagian cat yang tipis |
+| Sisi yang menghadap angin dan hujan | Setiap 2 bulan pada musim hujan | Perawatan lebih sering |
+| Sisi yang terlindung atap | 2 kali setahun | Cukup pembersihan rutin |
+
 Mencatat tanggal perawatan terakhir di buku kecil atau catatan ponsel sangat membantu. Tanpa catatan, perawatan cenderung hanya dilakukan setelah masalah muncul, dan itu sudah terlambat.
 
 ## Kapan Sebaiknya Tidak Mencoba Sendiri

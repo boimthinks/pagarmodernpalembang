@@ -70,6 +70,12 @@ Gerbang lipat membutuhkan ruang lebih sedikit karena daun terlipat ke samping, t
 
 Gerbang geser membutuhkan rel sepanjang lebar daun ditambah ruang parkir daun. Gerbang selebar 3,5 meter biasanya butuh rel 5 sampai 5,5 meter, dan rel itu harus berada di tanah yang rata.
 
+| Jenis daun | Ruang yang dibutuhkan | Catatan |
+|---|---|---|
+| Dorong | Ruang dalam selebar daun ditambah sekitar 30 sentimeter; dua daun 3,4 meter butuh ruang sekitar 1,9 meter | Engsel menerima beban daun |
+| Lipat | Ruang lebih sedikit, daun terlipat ke samping | Engsel dan titik las bertambah, perawatan lebih sering |
+| Geser | Rel sepanjang lebar daun ditambah ruang parkir daun; daun 3,5 meter butuh rel 5 sampai 5,5 meter | Rel harus berada di tanah yang rata |
+
 Perbandingan lengkap ketiga jenis daun ada di [pintu gerbang laser cutting dorong vs lipat](/pintu/pintu-gerbang-laser-cutting-dorong-vs-lipat/). Untuk yang mempertimbangkan motor penggerak, baca juga [pintu gerbang geser otomatis vs manual](/pintu/pintu-gerbang-geser-otomatis-vs-manual/).
 
 ## Kemiringan jalan dan posisi rel

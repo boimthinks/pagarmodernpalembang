@@ -100,6 +100,12 @@ Kalau gagang sudah ada di dua sisi tetapi terasa goyah, masalahnya di pengikat, 
 
 Kalau tangga terlalu gelap, penambahan lampu lebih murah daripada mengganti railing, dan dampaknya langsung terasa.
 
+| Kondisi railing | Tindakan | Catatan |
+|---|---|---|
+| Gagang hanya ada di satu sisi | Tambah railing di sisi seberang | Pakai baseplate dan dynabolt tanpa membongkar anak tangga |
+| Gagang di dua sisi tetapi terasa goyah | Kencangkan baut; bila lubang melebar, bor ulang dengan angkur lebih besar | Masalah ada di pengikat, bukan panel |
+| Tangga terlalu gelap | Tambah lampu | Lebih murah daripada mengganti railing |
+
 ## Pemeriksaan berkala di rumah berisi lansia
 
 Pemeriksaan sederhana setiap tiga bulan sudah cukup.

@@ -92,6 +92,13 @@ Gerbang lipat memakai rel atas dan rel bawah, sehingga masalahnya mirip dengan g
 
 Untuk gerbang otomatis, genangan lebih berbahaya karena motor penggerak dan sensor tidak dirancang untuk terkena air. Panduan kelistrikan dan motor ada di [pintu gerbang geser otomatis vs manual](/blog/pintu-gerbang-geser-otomatis-vs-manual/).
 
+| Jenis gerbang | Bagian yang terdampak genangan | Catatan |
+|---|---|---|
+| Geser | Rel di lantai | Paling terdampak genangan karena memiliki rel bawah |
+| Dorong | Tidak memakai rel bawah, engsel bisa berkarat bila air menggenang di bawah tiang | Masalah utama di engsel |
+| Lipat | Rel atas dan rel bawah | Masalahnya mirip dengan gerbang geser |
+| Otomatis | Motor penggerak dan sensor | Tidak dirancang untuk terkena air |
+
 ## Kapan perlu membongkar lantai
 
 Kalau genangan sudah rutin terjadi setiap hujan dan tidak surut, perbaikan kecil tidak akan cukup. Yang perlu dilakukan adalah membongkar sebagian lantai di jalur rel, membuat saluran baru, lalu mengecor ulang dengan kemiringan yang benar.

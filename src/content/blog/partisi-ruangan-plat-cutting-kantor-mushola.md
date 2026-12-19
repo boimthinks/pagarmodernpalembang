@@ -28,6 +28,14 @@ Fungsi kantor dan mushola sering memakai solusi yang sama. Keduanya membutuhkan 
 
 Partisi plat cutting laser cocok karena bisa dibongkar dan dipindah tanpa merusak struktur. Namun ada batas yang perlu dipahami sejak awal. Partisi ini pembatas visual, bukan peredam suara. Kalau Anda mengadakan rapat dengan suara keras setiap hari, ruangan tetap harus memakai pintu tertutup dan panel akustik.
 
+| Aspek | Partisi untuk kantor di rumah | Partisi untuk mushola |
+|---|---|---|
+| Fokus utama | Cahaya alami dan sirkulasi | Pandangan dari ruang keluarga saat shalat |
+| Kerapatan bagian bawah | Lebih rapat untuk menutup pandangan orang berdiri | Bukaan di bawah 20 persen |
+| Bukaan keseluruhan | 30 sampai 50 persen, bagian atas lebih terbuka | Bagian atas tetap terbuka untuk sirkulasi |
+| Motif | Geometris berulang dengan garis tipis | Geometris berulang, bukan figuratif |
+| Catatan | Bagian bawah yang rapat menutup pandangan dari ruang tamu | Posisi partisi memisahkan sisi yang berhadapan dengan pintu tamu |
+
 ## Menentukan Kerapatan Motif untuk Kantor di Rumah
 
 Kantor di rumah membutuhkan cahaya alami dan sirkulasi. Motif yang terlalu rapat akan membuat ruang terasa seperti lemari.
