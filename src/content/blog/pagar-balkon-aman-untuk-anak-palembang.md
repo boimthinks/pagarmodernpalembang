@@ -1,6 +1,6 @@
 ---
 title: "Pagar Balkon Aman untuk Anak di Rumah"
-titleSeo: "Pagar Balkon Plat Cutting yang Aman untuk Anak di Rumah Palembang"
+titleSeo: "Pagar Balkon Plat Cutting Aman untuk Anak Palembang"
 tipe: "artikel"
 label_produk: "balkon"
 excerpt: "Jarak kisi, tinggi railing, dan pilihan motif menentukan apakah balkon aman untuk anak. Ini patokan praktis sebelum memesan pagar balkon plat cutting."

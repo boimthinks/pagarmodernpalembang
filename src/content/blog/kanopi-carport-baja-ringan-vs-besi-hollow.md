@@ -1,9 +1,9 @@
 ---
 title: "Kanopi Carport Baja Ringan vs Besi Hollow Palembang"
-titleSeo: "Kanopi Carport Baja Ringan atau Besi Hollow untuk Rumah Palembang"
+titleSeo: "Kanopi Carport Baja Ringan atau Besi Hollow Palembang"
 tipe: "artikel"
 label_produk: "kanopi"
-excerpt: "Bandingkan rangka kanopi carport baja ringan dan besi hollow untuk rumah Palembang, dari kekuatan bentang, risiko karat, sampai kemudahan pasang plafon plat cutting."
+excerpt: "Bandingkan rangka kanopi carport baja ringan dan besi hollow untuk rumah Palembang, dari kekuatan bentang, risiko karat, sampai kemudahan pasang plafon."
 date: "28 November 2026"
 topik: "panduan"
 imgurl: "/blog/kanopi-carport-baja-ringan-vs-besi-hollow_poco.webp"

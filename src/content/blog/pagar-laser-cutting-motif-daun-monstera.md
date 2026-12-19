@@ -1,6 +1,6 @@
 ---
 title: "Pagar Laser Cutting Motif Daun Monstera"
-titleSeo: "Pagar Laser Cutting Motif Daun Monstera Palembang"
+titleSeo: "Pagar Laser Cutting Motif Daun Monstera di Palembang"
 tipe: "motif"
 label_produk: "pagar"
 excerpt: "Koleksi pagar laser cutting motif daun monstera tropis modern. Plat besi galvanis presisi mesin fiber laser workshop Sriwijaya Grafika Palembang."

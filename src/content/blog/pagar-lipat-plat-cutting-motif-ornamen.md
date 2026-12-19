@@ -1,6 +1,6 @@
 ---
 title: "Pagar Lipat Plat Cutting Ornamen Geometris Palembang"
-titleSeo: "Pagar Lipat Plat Cutting Laser Motif Ornamen Geometris Palembang"
+titleSeo: "Pagar Lipat Plat Cutting Laser Ornamen Geometris Palembang"
 tipe: "motif"
 label_produk: "pagar"
 excerpt: "Inspirasi pagar lipat plat cutting motif ornamen geometris modern di Palembang. Empat modul daun presisi laser fiber hemat ruang carport hunian."

@@ -1,6 +1,6 @@
 ---
 title: "Pagar Dorong Plat Cutting Motif Floral Putih Mewah"
-titleSeo: "Pagar Dorong Plat Cutting Motif Floral Palembang Kombinasi Kisi"
+titleSeo: "Pagar Dorong Plat Cutting Motif Floral Kombinasi Kisi"
 tipe: "motif"
 label_produk: "pagar"
 excerpt: "Koleksi desain pagar dorong plat cutting motif floral kombinasi kisi vertikal di Palembang. Sentuhan putih ivory mewah dengan pintu pedestrian kecil."

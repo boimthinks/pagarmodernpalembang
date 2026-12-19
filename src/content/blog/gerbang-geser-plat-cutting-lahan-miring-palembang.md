@@ -1,6 +1,6 @@
 ---
 title: "Gerbang Geser di Lahan Miring Palembang"
-titleSeo: "Pintu Gerbang Geser Plat Cutting untuk Lahan Miring di Palembang"
+titleSeo: "Pintu Gerbang Geser Plat Cutting Lahan Miring Palembang"
 tipe: "artikel"
 label_produk: "pintu"
 excerpt: "Lahan miring membuat rel gerbang geser cepat macet dan air menggenang. Ini cara menyiasati kemiringan halaman Palembang tanpa mengorbankan motif plat cutting."

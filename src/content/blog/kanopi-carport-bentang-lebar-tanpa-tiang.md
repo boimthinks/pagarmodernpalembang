@@ -1,6 +1,6 @@
 ---
 title: "Kanopi Carport Bentang Lebar Tanpa Tiang"
-titleSeo: "Kanopi Carport Bentang Lebar Tanpa Tiang Tengah untuk Rumah Palembang"
+titleSeo: "Kanopi Carport Bentang Lebar Tanpa Tiang Palembang"
 tipe: "artikel"
 label_produk: "kanopi"
 excerpt: "Carport bentang enam meter tanpa tiang tengah menuntut balok baja yang benar, bukan hollow tipis. Ini hitungan sederhana sebelum kanopi plat cutting dipesan."

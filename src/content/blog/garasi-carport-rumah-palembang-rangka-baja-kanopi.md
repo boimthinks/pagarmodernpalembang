@@ -1,6 +1,6 @@
 ---
 title: "Garasi Carport Rumah Palembang dan Rangka Baja Kanopi"
-titleSeo: "Membangun Garasi Carport Rumah Palembang dengan Rangka Baja Kanopi"
+titleSeo: "Membangun Garasi Carport Rumah Palembang Rangka Baja Kanopi"
 tipe: "artikel"
 label_produk: "kanopi"
 excerpt: "Panduan membangun garasi carport rumah di Palembang dengan rangka baja dan plafon plat cutting, dari tinggi minimal, kemiringan atap, sampai talang air hujan."

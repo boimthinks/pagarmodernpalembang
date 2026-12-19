@@ -1,9 +1,9 @@
 ---
 title: "Partisi Plat Cutting untuk Kantor dan Mushola Rumah"
-titleSeo: "Partisi Ruangan Plat Cutting Laser untuk Kantor dan Mushola Palembang"
+titleSeo: "Partisi Ruangan Plat Cutting untuk Kantor dan Mushola"
 tipe: "artikel"
 label_produk: "partisi"
-excerpt: "Panduan memakai partisi plat cutting laser sebagai sekat kantor di dalam rumah dan pembatas mushola, dari kerapatan motif sampai cara memasang tanpa melubangi lantai."
+excerpt: "Panduan memakai partisi plat cutting laser sebagai sekat kantor di rumah dan pembatas mushola, dari kerapatan motif sampai cara memasang tanpa melubangi lantai."
 date: "1 Desember 2026"
 topik: "panduan"
 imgurl: "/blog/partisi-ruangan-plat-cutting-kantor-mushola_poco.webp"

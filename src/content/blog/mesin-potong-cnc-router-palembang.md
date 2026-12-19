@@ -1,6 +1,6 @@
 ---
 title: "Mengenal Mesin Potong CNC Router Workshop Palembang"
-titleSeo: "Mesin CNC Router Ukir ACP PVC dan Kayu Palembang"
+titleSeo: "Mesin CNC Router Ukir ACP PVC dan Kayu di Palembang"
 tipe: "artikel"
 label_produk: "blog"
 excerpt: "Fungsi mesin CNC router workshop Sriwijaya Grafika Palembang untuk mengukir panel ACP, PVC foam board, MDF, dan kayu lapis partisi ruangan presisi."

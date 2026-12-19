@@ -1,6 +1,6 @@
 ---
 title: "Pagar Laser Cutting Motif Batik Flora Elegan"
-titleSeo: "Pagar Laser Cutting Motif Batik Flora Palembang"
+titleSeo: "Pagar Laser Cutting Motif Batik Flora Elegan Palembang"
 tipe: "motif"
 label_produk: "pagar"
 excerpt: "Koleksi pagar laser cutting motif batik flora ornamen sulur tanaman tropis. Plat besi galvanis presisi mesin fiber laser workshop Palembang."

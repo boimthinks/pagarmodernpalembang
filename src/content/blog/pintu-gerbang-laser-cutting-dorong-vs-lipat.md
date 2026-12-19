@@ -1,6 +1,6 @@
 ---
 title: "Pintu Gerbang Laser Cutting Dorong vs Lipat Palembang"
-titleSeo: "Memilih Pintu Gerbang Plat Cutting Dorong atau Lipat Palembang"
+titleSeo: "Pintu Gerbang Plat Cutting Dorong atau Lipat Palembang"
 tipe: "artikel"
 label_produk: "pintu"
 excerpt: "Panduan memilih pintu gerbang plat cutting laser sistem dorong atau lipat untuk carport rumah di Palembang lengkap komparasi teknis dan estimasi biaya."

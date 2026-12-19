@@ -1,9 +1,9 @@
 ---
 title: "Pintu Gerbang Geser Otomatis vs Manual Palembang"
-titleSeo: "Pintu Gerbang Geser Otomatis atau Manual untuk Rumah Palembang"
+titleSeo: "Pintu Gerbang Geser Otomatis atau Manual Rumah Palembang"
 tipe: "artikel"
 label_produk: "pintu"
-excerpt: "Bandingkan pintu gerbang geser otomatis dan manual untuk rumah Palembang, dari kebutuhan listrik, lebar plat maksimum, beban roda, sampai biaya perawatan tahunan."
+excerpt: "Bandingkan pintu gerbang geser otomatis dan manual untuk rumah Palembang, dari kebutuhan listrik, lebar plat maksimum, beban roda, sampai biaya perawatan."
 date: "28 November 2026"
 topik: "panduan"
 imgurl: "/blog/pintu-gerbang-geser-otomatis-vs-manual_poco.webp"

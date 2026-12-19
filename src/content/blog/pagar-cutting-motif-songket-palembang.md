@@ -1,6 +1,6 @@
 ---
 title: "Pagar Cutting Motif Songket Palembang"
-titleSeo: "Pagar Cutting Motif Songket Plat Tebal Palembang"
+titleSeo: "Pagar Laser Cutting Motif Songket Plat Tebal Palembang"
 tipe: "motif"
 label_produk: "pagar"
 excerpt: "Koleksi desain pagar cutting motif songket Palembang mewah dengan ornamen bungo intan dan pucuk rebung plat tebal tahan cuaca terik."

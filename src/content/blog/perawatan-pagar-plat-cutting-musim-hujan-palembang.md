@@ -1,6 +1,6 @@
 ---
 title: "Perawatan Pagar Plat Cutting di Musim Hujan Palembang"
-titleSeo: "Cara Merawat Pagar Plat Cutting Laser Saat Musim Hujan Palembang"
+titleSeo: "Cara Merawat Pagar Plat Cutting di Musim Hujan Palembang"
 tipe: "artikel"
 label_produk: "blog"
 excerpt: "Jadwal dan cara merawat pagar plat cutting laser di musim hujan Palembang, dari titik karat pertama, sela motif yang menyimpan air, sampai cat ulang tahunan."

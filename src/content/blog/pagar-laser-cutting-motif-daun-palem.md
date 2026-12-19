@@ -1,6 +1,6 @@
 ---
 title: "Pagar Laser Cutting Motif Daun Palem"
-titleSeo: "Pagar Laser Cutting Motif Daun Palem Palembang"
+titleSeo: "Pagar Laser Cutting Motif Daun Palem Palembang Minimalis"
 tipe: "motif"
 label_produk: "pagar"
 excerpt: "Koleksi pagar laser cutting motif daun palem kipas tropis. Garis kisi menjari vertikal yang elegan, kokoh, dan berkelas untuk rumah modern Palembang."

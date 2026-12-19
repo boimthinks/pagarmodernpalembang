@@ -1,6 +1,6 @@
 ---
 title: "Railing Balkon Kaca vs Plat Cutting Palembang"
-titleSeo: "Railing Balkon Kaca Tempered atau Plat Cutting Laser di Palembang"
+titleSeo: "Railing Balkon Kaca Tempered vs Plat Cutting Palembang"
 tipe: "artikel"
 label_produk: "railing"
 excerpt: "Bandingkan railing balkon kaca tempered dan plat cutting laser untuk rumah Palembang, dari kekuatan angin, perawatan, privasi, sampai biaya per meter lari."

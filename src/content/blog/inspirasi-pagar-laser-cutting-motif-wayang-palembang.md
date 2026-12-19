@@ -1,6 +1,6 @@
 ---
 title: "Pagar Laser Cutting Motif Wayang Palembang"
-titleSeo: "Pagar Laser Cutting Motif Wayang Mewah Palembang"
+titleSeo: "Pagar Laser Cutting Motif Wayang Mewah Palembang Kayu"
 tipe: "artikel"
 label_produk: "pagar"
 excerpt: "Pagar laser cutting motif wayang di Palembang. Ragam pola gunungan, spesifikasi plat anti melengkung, proteksi epoxy cuaca tropis, dan estimasi biaya per meter."
