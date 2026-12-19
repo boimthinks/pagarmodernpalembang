@@ -4,13 +4,13 @@ titleSeo: "Panduan Ukuran Pintu Gerbang Mobil dan Motor Palembang"
 tipe: "artikel"
 label_produk: "pintu"
 excerpt: "Lebar bersih 3 meter sering tidak cukup untuk dua mobil berpapasan. Ini patokan lebar, tinggi, dan ruang buka gerbang plat cutting di rumah Palembang."
-date: "14 Desember 2026"
+date: "20 Desember 2026"
 topik: "panduan"
 imgurl: "/blog/ukuran-pintu-gerbang-rumah-mobil-motor.webp"
 imgalt: "Pintu gerbang plat cutting laser dua daun di rumah Palembang dengan ruang buka ke dalam halaman"
 pengantar: "Ukuran pintu gerbang biasanya ditentukan setelah pagar berdiri. Tiang sudah dicor, batas tanah sudah dipatok, lalu pemilik rumah baru sadar bahwa mobil terlebar di keluarga tidak bisa masuk tanpa melipat spion. Ada juga yang memesan daun selebar empat meter, tetapi lupa bahwa daun itu perlu ruang untuk membuka ke dalam. Perhitungan ukuran gerbang sebenarnya tidak rumit, asalkan dimulai dari kendaraan yang paling sering lewat, bukan dari lebar tanah yang tersisa. Artikel ini merangkum patokan yang kami pakai saat survei gerbang rumah di Palembang, termasuk lebar bersih, tinggi, ruang buka, dan titik tiang yang sering salah."
 kesimpulan: "Mulai dari kendaraan terlebar yang rutin masuk, tambahkan enam puluh sentimeter untuk ruang manuver, lalu tentukan jenis daun dan arah bukanya. Untuk satu mobil keluarga, lebar bersih 3 meter sudah nyaman, sedangkan dua mobil berpapasan butuh mendekati 4 meter. Tinggi gerbang 1,8 sampai 2,2 meter cukup untuk pandangan pengemudi dan tetap sesuai aturan pagar cluster. Sebelum tiang dicor, kirim ukuran lebar bidang, jenis mobil, dan foto jalan depan ke WhatsApp Sriwijaya Grafika 0852-1511-1125 supaya gambar kerja dibuat dari angka yang benar."
-published: false
+published: true
 faq:
   - question: "Berapa lebar pintu gerbang yang ideal untuk satu mobil?"
     answer: "Lebar bersih 3 meter sudah nyaman untuk satu mobil keluarga, dengan daun dua bagian atau satu daun lebar. Kalau halaman sempit dan mobil harus berbelok saat masuk, tambahkan ruang menjadi 3,2 sampai 3,5 meter karena ruang manuver ikut menentukan."
