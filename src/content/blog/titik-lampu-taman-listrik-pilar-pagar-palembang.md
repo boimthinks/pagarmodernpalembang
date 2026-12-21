@@ -4,13 +4,13 @@ titleSeo: "Titik Lampu Taman dan Listrik di Pilar Pagar Palembang"
 tipe: "artikel"
 label_produk: "pagar"
 excerpt: "Lampu taman dan stopkontak di pilar pagar sebaiknya direncanakan sebelum cor. Ini posisi titik, jalur kabel, dan cara menghindari air masuk ke kotak sambungan."
-date: "15 Desember 2026"
+date: "21 Desember 2026"
 topik: "panduan"
 imgurl: "/blog/titik-lampu-taman-listrik-pilar-pagar-palembang_poco.webp"
 imgalt: "Pilar pagar dengan lampu taman dan kotak sambungan listrik di rumah Palembang"
 pengantar: "Pilar pagar sering diberi lampu taman agar wajah rumah terlihat jelas pada malam hari. Yang jarang dipikirkan adalah bagaimana kabel mencapai titik itu. Kabel yang ditanam tanpa jalur khusus akan rusak saat pekerjaan taman, dan kotak sambungan yang diletakkan sembarangan menjadi tempat air masuk. Perencanaan titik listrik sebaiknya dilakukan bersamaan dengan gambar pagar, bukan setelah pilar selesai dicor."
 kesimpulan: "Sediakan jalur pipa untuk kabel di dalam pilar sebelum cor, tempatkan kotak sambungan di posisi yang tidak terkena cipratan, dan pisahkan jalur lampu dari jalur stopkontak. Gunakan lampu dan kotak dengan perlindungan yang sesuai untuk luar ruang. Kalau Anda sedang menyiapkan pilar pagar dengan lampu taman, kirim gambar denah dan titik lampunya ke WhatsApp Sriwijaya Grafika 0852-1511-1125 agar jalur kabel bisa dihitung bersama rangka pagar."
-published: false
+published: true
 faq:
   - question: "Apakah jalur kabel harus dipasang sebelum pilar dicor?"
     answer: "Sebaiknya ya. Pipa jalur kabel yang ditanam di dalam pilar sebelum cor membuat kabel terlindung dan bisa diganti tanpa membongkar beton. Kalau pilar sudah selesai, kabel hanya bisa ditempel di permukaan atau dibor menembus beton, dan keduanya kurang rapi serta rawan air masuk."
