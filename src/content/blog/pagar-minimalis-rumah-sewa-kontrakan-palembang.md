@@ -4,13 +4,13 @@ titleSeo: "Pagar Minimalis untuk Rumah Sewa dan Kontrakan Palembang"
 tipe: "artikel"
 label_produk: "pagar"
 excerpt: "Pagar rumah sewa harus kuat menahan pemakaian berganti penghuni, tetapi tidak boleh mahal. Ini motif, ketebalan, dan perawatan yang masuk akal untuk kontrakan."
-date: "16 Desember 2026"
+date: "23 Desember 2026"
 topik: "tips"
 imgurl: "/blog/pagar-minimalis-rumah-sewa-kontrakan-palembang_poco.webp"
 imgalt: "Pagar minimalis plat cutting di depan deretan rumah sewa di Palembang"
 pengantar: "Rumah sewa dan kontrakan di Palembang dipakai berganti penghuni setiap satu sampai dua tahun. Pagar yang dipilih pemilik biasanya paling murah, lalu diperbaiki berulang setiap kali penghuni berganti. Padahal ada pilihan yang biayanya tidak jauh berbeda tetapi jauh lebih tahan, karena fokusnya bukan pada motif rumit, melainkan pada ketebalan dan sambungan."
 kesimpulan: "Untuk rumah sewa, pilih motif terbuka yang mudah dibersihkan, ketebalan plat yang cukup untuk menahan benturan, dan sambungan las penuh di rangka. Hindari motif rapat dan ornamen kecil yang sulit dicat ulang. Perawatan tahunan berupa sapu dan cat di titik karat jauh lebih murah daripada mengganti panel. Kirim jumlah unit dan lebar bidang ke WhatsApp Sriwijaya Grafika 0852-1511-1125 untuk menghitung kebutuhan pagar beberapa unit sekaligus."
-published: false
+published: true
 faq:
   - question: "Mengapa pagar rumah sewa cepat rusak dibanding pagar rumah sendiri?"
     answer: "Karena penghuni tidak merasa memiliki. Pintu gerbang dibanting, pagar didorong saat membawa barang, dan permukaan tidak pernah dibersihkan. Pagar untuk rumah sewa sebaiknya dirancang untuk pemakaian kasar, bukan dipilih dari motif yang paling murah."
