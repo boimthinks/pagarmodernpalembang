@@ -4,14 +4,14 @@ titleSeo: "Balkon Plat Cutting dengan Pot Tanaman dan Drainase Teras"
 tipe: "artikel"
 label_produk: "balkon"
 excerpt: "Pasang pot tanaman di balkon plat cutting butuh celah bawah 2-3 cm agar air hujan mengalir lancar. Cek batas beban dan posisi kaki plat di Palembang."
-date: "23 Desember 2026"
+date: "17 Desember 2026"
 topik: "tips"
 imgurl: "/blog/balkon-plat-cutting-pot-tanaman-drainase-palembang.webp"
 imgalt: "Pagar balkon plat cutting laser dengan celah drainase dan deretan pot tanaman di rumah dua lantai Palembang"
 imgPrompt: "Photorealistic photo of ##srifika## checking the bottom clearance gap and floor anchor bracket on a laser cut steel balcony railing panel in ##workshop##, Palembang, tape measure pointing to the lower edge gap, steel balcony frame on workbench, documentary photography"
 pengantar: "Banyak pemilik rumah dua lantai di Palembang menyusun pot tanaman atau bak tanah langsung di balik pagar balkon plat cutting untuk memberi kesan asri di fasad lantai atas. Masalah baru terasa setelah beberapa bulan musim hujan: daun kering dan tanah menyumbat sudut lantai dak, air menggenangi kaki plat besi hingga timbul karat di dasar pagar, dan lumut mulai merembes ke dinding luar."
 kesimpulan: "Meletakkan pot tanaman di balkon tetap aman dan bersih selama panel plat cutting diberi jarak bersih 2 sampai 3 cm dari lantai keramik, bak tanam tidak menempel ke panel besi, dan lubang buangan air teras tetap bebas dari guguran daun. Kirim ukuran panjang balkon serta rencana penempatan pot ke WhatsApp Sriwijaya Grafika 0852-1511-1125 untuk perhitungan tebal plat dan dudukan kaki rangka yang tepat."
-published: true
+published: false
 faq:
   - question: "Kenapa kaki pagar balkon plat cutting sering berkarat lebih cepat jika ada tanaman?"
     answer: "Air siraman dan air hujan yang membawa sisa tanah dan pupuk sering menggenang di pertemuan rangka bawah pagar dengan lantai teras. Bila bagian bawah panel dibuat rapat menempel lantai tanpa celah udara, kelembapan tertahan berjam-jam setiap hari sehingga lapisan cat cepat terkelupas dan memicu karat."
